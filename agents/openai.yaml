@@ -1,0 +1,4 @@
+interface:
+  display_name: "字节式产品决策系统"
+  short_description: "用证据、指标、商业模型和风险门槛输出可追溯的产品决策包"
+  default_prompt: "Use $build-products-like-bytedance to produce a production-grade decision packet for my product, including lifecycle gate, evidence, metrics, economics, risks, experiment, and build/change/pause/kill decision."
